@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ficha de Avaliação – Módulo 10</title>
+<style>
+:root{--azul:#24476b;--azul-claro:#eaf1f7;--borda:#d8e0e8;--texto:#263442;--fundo:#f4f6f8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);font-family:Arial,Helvetica,sans-serif;color:var(--texto);line-height:1.5}
+main{max-width:900px;margin:28px auto;padding:0 18px}
+header,.card,.result{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:22px;margin-bottom:16px}
+header{border-top:6px solid var(--azul)}
+.eyebrow{font-size:.82rem;letter-spacing:.08em;color:var(--azul);font-weight:bold;text-transform:uppercase}
+h1{font-size:1.7rem;margin:5px 0;color:#172b40}
+h2{font-size:1.08rem;margin:0 0 14px}
+.meta{color:#5d6b78;font-size:.92rem}
+label{display:block;font-weight:600;margin:10px 0 6px}
+input[type=text],textarea,select{width:100%;padding:11px 12px;border:1px solid #b9c5d0;border-radius:7px;font:inherit;background:#fff;color:var(--texto)}
+textarea{min-height:110px;resize:vertical}
+.option{display:flex;align-items:flex-start;gap:9px;margin:9px 0;font-weight:normal;cursor:pointer}
+.option input{margin-top:5px}
+.points{font-size:.86rem;color:#526b83;font-weight:normal;margin-left:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{border:0;border-radius:8px;padding:12px 18px;font:600 1rem Arial;cursor:pointer}
+.primary{background:var(--azul);color:white}
+.secondary{background:#e8edf2;color:#23384d}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.result{border-left:6px solid #c58a24}
+.result h2{margin-bottom:5px}
+.big{font-size:2rem;font-weight:bold;color:var(--azul)}
+.small{font-size:.9rem;color:#5d6873}
+.notice{background:#fff8e9;border-left:4px solid #d59a2c;padding:12px 14px;border-radius:6px}
+footer{font-size:.85rem;color:#65717c;text-align:center;margin:24px 0}
+@media(max-width:600px){main{margin:12px auto;padding:0 10px}.grid{grid-template-columns:1fr}header,.card,.result{padding:16px}}
+@media print{
+ body{background:#fff;font-size:10.5pt}
+ main{max-width:none;margin:0;padding:0}
+ header,.card,.result{break-inside:avoid;box-shadow:none;border:1px solid #bbb;margin-bottom:10px;padding:13px}
+ .actions,.no-print{display:none!important}
+ input[type=text],textarea,select{border:1px solid #999}
+ textarea{min-height:75px}
+ .result{border-left:5px solid #777}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="eyebrow">Escola Profissional de Gaia · 12.º · GEI – SDAC</div>
+ <h1>Módulo 10 — Programação de Microprocessadores</h1>
+ <div class="meta">Manual de Apoio ao aluno – Prof. Maria Dias</div>
+ <hr>
+ <div class="eyebrow">Avaliação final · Módulo 10</div>
+ <h2>Ficha de avaliação de conhecimentos</h2>
+ <p>Responde a todas as questões. A ficha inclui escolha múltipla, verdadeiro/falso, resposta curta, associação e resposta escrita. A classificação é apresentada numa escala de 0 a 20 valores.</p>
+ <div class="meta">Cotação: 20 valores · 11 questões</div>
+</header>
+
+<section class="card">
+ <label for="nome">Nome completo do aluno</label>
+ <input id="nome" type="text" placeholder="Escreve o teu nome completo" required>
+ <div class="grid">
+  <div><label for="turma">Turma</label><input id="turma" type="text" placeholder="Ex.: 12.º ..."></div>
+  <div><label for="data">Data</label><input id="data" type="text" placeholder="DD/MM/AAAA"></div>
+ </div>
+</section>
+
+<form id="avaliacao">
+<section class="card">
+ <h2>1. Qual é a função principal da ALU? <span class="points">2 valores</span></h2>
+ <label class="option"><input type="radio" name="q1" value="a"> A. Armazenar ficheiros permanentemente</label>
+ <label class="option"><input type="radio" name="q1" value="b"> B. Realizar operações aritméticas e lógicas</label>
+ <label class="option"><input type="radio" name="q1" value="c"> C. Controlar exclusivamente o monitor</label>
+ <label class="option"><input type="radio" name="q1" value="d"> D. Gerir utilizadores do sistema operativo</label>
+</section>
+
+<section class="card">
+ <h2>2. O Assembly é uma linguagem independente da arquitetura do processador. <span class="points">1 valor</span></h2>
+ <label class="option"><input type="radio" name="q2" value="v"> Verdadeiro</label>
+ <label class="option"><input type="radio" name="q2" value="f"> Falso</label>
+</section>
+
+<section class="card">
+ <h2>3. Converte 2Ah (hexadecimal) para decimal. <span class="points">2 valores</span></h2>
+ <input type="text" name="q3" placeholder="Escreve a tua resposta" autocomplete="off">
+</section>
+
+<section class="card">
+ <h2>4. Qual é a instrução que copia um valor para um registo em Assembly x86? <span class="points">2 valores</span></h2>
+ <label class="option"><input type="radio" name="q4" value="a"> A. JMP</label>
+ <label class="option"><input type="radio" name="q4" value="b"> B. RET</label>
+ <label class="option"><input type="radio" name="q4" value="c"> C. MOV</label>
+ <label class="option"><input type="radio" name="q4" value="d"> D. CMP</label>
+</section>
+
+<section class="card">
+ <h2>5. A instrução CALL permite chamar uma rotina e guardar o endereço de retorno. <span class="points">1 valor</span></h2>
+ <label class="option"><input type="radio" name="q5" value="v"> Verdadeiro</label>
+ <label class="option"><input type="radio" name="q5" value="f"> Falso</label>
+</section>
+
+<section class="card">
+ <h2>6. Uma pilha funciona segundo que princípio? Escreve a sigla ou a expressão. <span class="points">2 valores</span></h2>
+ <input type="text" name="q6" placeholder="Escreve a tua resposta" autocomplete="off">
+</section>
+
+<section class="card">
+ <h2>7. Qual é a principal vantagem das interrupções face ao polling? <span class="points">2 valores</span></h2>
+ <label class="option"><input type="radio" name="q7" value="a"> A. O CPU consulta continuamente o dispositivo</label>
+ <label class="option"><input type="radio" name="q7" value="b"> B. O dispositivo pode sinalizar quando necessita de atenção</label>
+ <label class="option"><input type="radio" name="q7" value="c"> C. Eliminam a necessidade de memória</label>
+ <label class="option"><input type="radio" name="q7" value="d"> D. Impedem a execução de outras tarefas</label>
+</section>
+
+<section class="card">
+ <h2>8. Relaciona cada conceito com a respetiva função. <span class="points">2 valores</span></h2>
+ <p class="meta">Seleciona uma correspondência para cada conceito.</p>
+ <div class="grid">
+  <div><label for="kernel">Kernel</label><select id="kernel" name="kernel"><option value="">Seleciona a correspondência</option><option value="sistema">Núcleo do sistema operativo que gere recursos</option><option value="hardware">Permite a comunicação com um dispositivo de hardware</option><option value="erro">Ferramenta para localizar e corrigir erros</option><option value="dados">Área temporária para guardar dados</option></select></div>
+  <div><label for="driver">Driver</label><select id="driver" name="driver"><option value="">Seleciona a correspondência</option><option value="sistema">Núcleo do sistema operativo que gere recursos</option><option value="hardware">Permite a comunicação com um dispositivo de hardware</option><option value="erro">Ferramenta para localizar e corrigir erros</option><option value="dados">Área temporária para guardar dados</option></select></div>
+  <div><label for="debugger">Debugger</label><select id="debugger" name="debugger"><option value="">Seleciona a correspondência</option><option value="sistema">Núcleo do sistema operativo que gere recursos</option><option value="hardware">Permite a comunicação com um dispositivo de hardware</option><option value="erro">Ferramenta para localizar e corrigir erros</option><option value="dados">Área temporária para guardar dados</option></select></div>
+  <div><label for="buffer">Buffer</label><select id="buffer" name="buffer"><option value="">Seleciona a correspondência</option><option value="sistema">Núcleo do sistema operativo que gere recursos</option><option value="hardware">Permite a comunicação com um dispositivo de hardware</option><option value="erro">Ferramenta para localizar e corrigir erros</option><option value="dados">Área temporária para guardar dados</option></select></div>
+ </div>
+</section>
+
+<section class="card">
+ <h2>9. Qual é a sequência correta para ler dados de um ficheiro em Linux? <span class="points">2 valores</span></h2>
+ <label class="option"><input type="radio" name="q9" value="a"> A. read → open → close</label>
+ <label class="option"><input type="radio" name="q9" value="b"> B. open → read → close</label>
+ <label class="option"><input type="radio" name="q9" value="c"> C. close → read → open</label>
+ <label class="option"><input type="radio" name="q9" value="d"> D. write → close → open</label>
+</section>
+
+<section class="card">
+ <h2>10. O que é uma system call? Responde numa frase curta. <span class="points">2 valores</span></h2>
+ <textarea name="q10" placeholder="Escreve a tua resposta..."></textarea>
+</section>
+
+<section class="card">
+ <h2>11. Explica, por palavras tuas, a função de um device driver. <span class="points">2 valores</span></h2>
+ <textarea name="q11" placeholder="Escreve a tua explicação..."></textarea>
+ <p class="meta">Esta resposta será sujeita à validação do/a professor/a.</p>
+</section>
+</form>
+
+<section class="card no-print">
+ <h2>Validação da resposta escrita (questão 11)</h2>
+ <p class="meta">A questão 11 é avaliada pelo/a professor/a. Depois de analisar a resposta, o/a professor/a deve selecionar a cotação atribuída. Esta opção não apresenta a resposta correta ao aluno.</p>
+ <label for="q11score">Cotação atribuída pelo/a professor/a</label>
+ <select id="q11score">
+  <option value="">Por validar</option><option value="0">0 valores</option><option value="0.5">0,5 valores</option><option value="1">1 valor</option><option value="1.5">1,5 valores</option><option value="2">2 valores</option>
+ </select>
+</section>
+
+<section class="result" aria-live="polite">
+ <h2>Classificação</h2>
+ <div id="estado" class="small">Preenche as respostas e seleciona «Calcular classificação».</div>
+ <div class="big" id="nota">— / 20</div>
+ <div id="detalhe" class="small">A classificação será calculada sem apresentar soluções nem indicar quais as respostas corretas.</div>
+ <div id="pendente" class="small"></div>
+</section>
+
+<div class="actions">
+ <button class="primary" type="button" onclick="calcular()">Calcular classificação</button>
+ <button class="secondary" type="button" onclick="window.print()">Imprimir / Guardar em PDF</button>
+ <button class="secondary" type="button" onclick="limparFicha()">Limpar respostas</button>
+</div>
+
+<div class="notice">
+ <strong>Nota:</strong> As questões de escolha múltipla, verdadeiro/falso, resposta curta e associação são corrigidas automaticamente. A questão 11 é avaliada pelo/a professor/a, que confirma o sentido da resposta e atribui a cotação correspondente antes da classificação definitiva. Não são apresentadas soluções nem indicações de correção.
+</div>
+
+<footer>Material pedagógico · Módulo 10 — Programação de Microprocessadores</footer>
+</main>
+
+<script>
+function normalizar(s){
+ return (s||"").toString().normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+}
+function escolhido(nome){
+ const el=document.querySelector('input[name="'+nome+'"]:checked');
+ return el?el.value:"";
+}
+function calcular(){
+ const nome=document.getElementById("nome").value.trim();
+ if(!nome){alert("Preenche o nome completo do aluno antes de calcular a classificação.");document.getElementById("nome").focus();return;}
+ let pontos=0, respondidas=0;
+ const marcar=(ok,valor,respondida)=>{if(respondida)respondidas++;if(ok)pontos+=valor;};
+ marcar(escolhido("q1")==="b",2,!!escolhido("q1"));
+ marcar(escolhido("q2")==="f",1,!!escolhido("q2"));
+ const q3=normalizar(document.querySelector('[name="q3"]').value).replace(/\s/g,"");
+ marcar(["42","42,0","42.0"].includes(q3),2,!!q3);
+ marcar(escolhido("q4")==="c",2,!!escolhido("q4"));
+ marcar(escolhido("q5")==="v",1,!!escolhido("q5"));
+ const q6=normalizar(document.querySelector('[name="q6"]').value).replace(/[\s-]/g,"");
+ marcar(["lifo","lastinfirstout","ultimoaentrarprimeiroasair"].includes(q6),2,!!q6);
+ marcar(escolhido("q7")==="b",2,!!escolhido("q7"));
+ const assoc=[["kernel","sistema"],["driver","hardware"],["debugger","erro"],["buffer","dados"]];
+ let acertosAssoc=0, preenchidosAssoc=0;
+ assoc.forEach(([id,correto])=>{const v=document.getElementById(id).value;if(v)preenchidosAssoc++;if(v===correto)acertosAssoc++;});
+ pontos+=(acertosAssoc/4)*2;
+ if(preenchidosAssoc)respondidas++;
+ marcar(escolhido("q9")==="b",2,!!escolhido("q9"));
+ const q10=normalizar(document.querySelector('[name="q10"]').value);
+ const palavras10=["sistema operativo","sistema operacional","sistema","kernel","nucleo","servico","servicos","pedido","solicita","chamada","interface","hardware"];
+ const q10ok=palavras10.some(p=>q10.includes(normalizar(p))) && (q10.includes("oper")||q10.includes("kernel")||q10.includes("nucleo")||q10.includes("servic")||q10.includes("pedido")||q10.includes("solicita")||q10.includes("chamada")||q10.includes("interface"));
+ marcar(q10ok,2,!!q10);
+ const q11=document.querySelector('[name="q11"]').value.trim();
+ const validacao=document.getElementById("q11score").value;
+ let total=pontos;
+ let texto="Pontuação automática: "+pontos.toLocaleString("pt-PT",{maximumFractionDigits:2})+" valores em 18.";
+ if(validacao!==""){
+   total+=Number(validacao);
+   document.getElementById("nota").textContent=total.toLocaleString("pt-PT",{minimumFractionDigits:0,maximumFractionDigits:2})+" / 20";
+   document.getElementById("estado").textContent="Classificação calculada (inclui a validação da questão 11).";
+   document.getElementById("pendente").textContent="Questão 11: "+Number(validacao).toLocaleString("pt-PT")+" / 2 valores.";
+ }else{
+   document.getElementById("nota").textContent=pontos.toLocaleString("pt-PT",{maximumFractionDigits:2})+" / 20*";
+   document.getElementById("estado").textContent="Classificação provisória — falta validar a questão 11.";
+   document.getElementById("pendente").textContent="* A questão 11 vale 2 valores e permanece por atribuir. A classificação definitiva só fica disponível após validação do/a professor/a.";
+ }
+ document.getElementById("detalhe").textContent=texto+" Não são mostradas respostas corretas nem a correção de cada questão.";
+}
+function limparFicha(){
+ if(!confirm("Queres apagar todas as respostas e os dados desta ficha?"))return;
+ document.getElementById("avaliacao").reset();
+ ["nome","turma","data"].forEach(id=>document.getElementById(id).value="");
+ document.getElementById("q11score").value="";
+ document.getElementById("nota").textContent="— / 20";
+ document.getElementById("estado").textContent="Preenche as respostas e seleciona «Calcular classificação».";
+ document.getElementById("detalhe").textContent="A classificação será calculada sem apresentar soluções nem indicar quais as respostas corretas.";
+ document.getElementById("pendente").textContent="";
+}
+</script>
+</body>
+</html>
